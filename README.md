@@ -82,46 +82,21 @@
   <img src="https://skillicons.dev/icons?i=unity&theme=dark" title="Unity" alt="Unity">
 </div>
 
-
-
-
 ## GitHub Statistics
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/rank.svg"
-    height="180"
-    alt="GitHub Rank"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EduardZherdiev&theme=github_dark&animation=rgb-soft&duration=6"
+    alt="Animated GitHub Statistics"
+    width="49%"
   >
-  &nbsp;&nbsp;
   <img
-    src="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/languages.svg"
-    height="180"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EduardZherdiev&theme=github_dark&animation=rgb-soft&duration=6"
     alt="Most Used Languages"
+    width="49%"
   >
 </p>
 
-
-<p align="center">
-  <img width="90%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=EduardZherdiev&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity"
-    alt="Contribution Activity Graph"
-  >
-</p>
-
- 
-## GitHub Statistics
- 
-<p align="center">
-  <img width="49%"
-    src="https://github-readme-stats-fast.vercel.app/api?username=EduardZherdiev&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,issues,contribs&line_height=40&card_width=450"
-    alt="GitHub Statistics"
-  >
-  <img width="49%"
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=EduardZherdiev&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=450"
-    alt="Most Used Languages"
-  >
-</p>
  
 <div align="center">
   <picture>
