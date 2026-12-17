@@ -14,61 +14,85 @@
 ## My Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,cs,bash&theme=dark" alt="Programming Languages">
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=dotnet,qt,mysql,sqlite,matlab&theme=dark" alt="Technologies">
-  <br><br>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/CLIPS-0F766E?style=for-the-badge" alt="CLIPS">
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" title="C++" alt="C++">
+  <img src="https://skillicons.dev/icons?i=qt&theme=dark" title="Qt" alt="Qt">
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" title="C" alt="C">
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" title="C Sharp" alt="C Sharp">
+  <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" title=".NET" alt=".NET">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" title="Python" alt="Python">
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" title="FastAPI" alt="FastAPI">
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" title="Bash" alt="Bash">
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" alt="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" title="TypeScript" alt="TypeScript">
+  <img src="https://skillicons.dev/icons?i=php&theme=dark" title="PHP" alt="PHP">
+  <img src="https://skillicons.dev/icons?i=ruby&theme=dark" title="Ruby" alt="Ruby">
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML" alt="HTML">
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" title="CSS / CSS Grid" alt="CSS">
+  <img src="https://skillicons.dev/icons?i=sass&theme=dark" title="Sass" alt="Sass">
+  <img src="https://skillicons.dev/icons?i=jquery&theme=dark" title="jQuery" alt="jQuery">
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" title="Node.js" alt="Node.js">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React">
+  <img src="https://skillicons.dev/icons?i=vue&theme=dark" title="Vue.js" alt="Vue.js">
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" title="Express.js" alt="Express.js">
+  <img src="https://skillicons.dev/icons?i=django&theme=dark" title="Django" alt="Django">
+  <img src="https://skillicons.dev/icons?i=flask&theme=dark" title="Flask" alt="Flask">
+  <img src="https://skillicons.dev/icons?i=laravel&theme=dark" title="Laravel" alt="Laravel">
+  <img src="https://skillicons.dev/icons?i=rails&theme=dark" title="Ruby on Rails" alt="Ruby on Rails">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" title="PostgreSQL" alt="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" title="MySQL" alt="MySQL">
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" title="SQLite" alt="SQLite">
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" title="MongoDB" alt="MongoDB">
+  <img src="https://skillicons.dev/icons?i=firebase&theme=dark" title="Firebase / Firestore" alt="Firebase">
+  <img src="https://skillicons.dev/icons?i=redis&theme=dark" title="Redis" alt="Redis">
 </div>
 
 ## Environments & Tools
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-  <img src="https://img.shields.io/badge/Qt%20Creator-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt Creator">
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-</div>
-
-## Languages
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Ukrainian-Native-0057B7?style=for-the-badge" alt="Ukrainian">
-  <img src="https://img.shields.io/badge/English-Learning-0EA5E9?style=for-the-badge" alt="English">
+  <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" title="Visual Studio" alt="Visual Studio">
+  <img src="https://skillicons.dev/icons?i=clion&theme=dark" title="CLion" alt="CLion">
+  <img src="https://skillicons.dev/icons?i=cmake&theme=dark" title="CMake" alt="CMake">
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" alt="Git">
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" alt="GitHub">
+  <img src="https://skillicons.dev/icons?i=gitlab&theme=dark" title="GitLab" alt="GitLab">
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" alt="Linux">
+  <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" title="Ubuntu" alt="Ubuntu">
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" title="Docker" alt="Docker">
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" title="Postman" alt="Postman">
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" title="GitHub Actions" alt="GitHub Actions">
+  <img src="https://cdn.simpleicons.org/render/46E3B7" width="48" title="Render" alt="Render">
+  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" title="Nginx" alt="Nginx">
+  <img src="https://skillicons.dev/icons?i=windows&theme=dark" title="Windows" alt="Windows">
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" title="Visual Studio Code" alt="Visual Studio Code">
+  <img src="https://skillicons.dev/icons?i=pycharm&theme=dark" title="PyCharm" alt="PyCharm">
+  <img src="https://skillicons.dev/icons?i=webstorm&theme=dark" title="WebStorm" alt="WebStorm">
+  <img src="https://skillicons.dev/icons?i=phpstorm&theme=dark" title="PhpStorm" alt="PhpStorm">
+  <img src="https://skillicons.dev/icons?i=idea&theme=dark" title="IntelliJ IDEA" alt="IntelliJ IDEA">
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" title="Figma" alt="Figma">
+  <img src="https://skillicons.dev/icons?i=arduino&theme=dark" title="Arduino" alt="Arduino">
+  <img src="https://skillicons.dev/icons?i=unity&theme=dark" title="Unity" alt="Unity">
 </div>
 
 ## GitHub Statistics
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=EduardZherdiev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&card_width=400" alt="GitHub Stats">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardZherdiev&layout=compact&theme=tokyonight&hide_border=true&card_width=400" alt="Top Languages">
-</div>
+<p align="center">
+  <img width="49%"
+    src="https://github-readme-stats-fast.vercel.app/api?username=EduardZherdiev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&card_width=450"
+    alt="GitHub Statistics"
+  >
+  <img width="49%"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=EduardZherdiev&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=450"
+    alt="Most Used Languages"
+  >
+</p>
+
 
 <div align="center">
-  <br>
-  <img width="70%" src="https://streak-stats.demolab.com?user=EduardZherdiev&theme=tokyonight&hide_border=true" alt="GitHub Streak">
-</div>
-
-<div align="center">
-  <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake.svg">
     <img alt="Contribution Snake" src="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
-</div>
-
-## Programming Language Ranks
-
-<div align="center">
-  <a href="https://gitlevel.vercel.app/u/EduardZherdiev">
-    <img src="https://gitlevel.vercel.app/api/card?username=EduardZherdiev" alt="GitLevel">
-  </a>
 </div>
 
 ## Featured Projects
