@@ -1,124 +1,179 @@
 
-<!-- ==================== HEADER ==================== -->
+<!-- ================================================== -->
+<!-- HEADER -->
+<!-- ================================================== -->
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=180&section=header&text=Eduard%20Zherdiev&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" width="100%">
-  
+
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Student+Programmer;C%2B%2B+%26+Software+Development;Exploring+New+Technologies;Always+Learning+Something+New" alt="Typing SVG">
 </div>
 
-<!-- ==================== PROFILE VIEWS ==================== -->
-
-<!--
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=EduardZherdiev&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views">
-</div>
--->
-
-<!-- ==================== ABOUT ME ==================== -->
+<!-- ================================================== -->
+<!-- ABOUT ME -->
+<!-- ================================================== -->
 
 ## About Me
 
-<div align="center">
+<p align="center">
+  <sub>I'm interested in building practical applications, understanding how software works and continuously improving my programming skills.</sub>
+</p>
 
-  <img src="https://img.shields.io/badge/Student%20Programmer-0EA5E9?style=for-the-badge" alt="Student Programmer">
-  <img src="https://img.shields.io/badge/Software%20Development-1E3A8A?style=for-the-badge" alt="Software Development">
-  <img src="https://img.shields.io/badge/Always%20Learning-0F172A?style=for-the-badge" alt="Always Learning">
+<!-- ================================================== -->
+<!-- MY STACK AND TOOLS -->
+<!-- ================================================== -->
 
-</div>
-
-I'm interested in building practical applications, understanding how software works and continuously improving my programming skills.
-
-<!-- ==================== LANGUAGES & TECHNOLOGIES ==================== -->
-
-## Languages & Technologies
+## My Stack and Tools
 
 <div align="center">
+
   <img src="https://skillicons.dev/icons?i=cpp,c,python,cs&theme=dark" alt="Programming Languages">
+
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,matlab&theme=dark" alt="Databases and MATLAB">
+
 </div>
 
-### Additional Technologies
+<!-- ================================================== -->
+<!-- TOOLS AND ENVIRONMENTS -->
+<!-- ================================================== -->
+
+## Tools & Environments
 
 <div align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
-  <img src="https://img.shields.io/badge/CLIPS-4B6F44?style=for-the-badge" alt="CLIPS">
-</div>
 
-<!-- ==================== TOOLS & ENVIRONMENT ==================== -->
-
-## Tools & Environment
-<!-- 
-### Option A — Skill Icons
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,qt,vscode&theme=dark" alt="Development Tools">
-</div>
-
-### Option C — Badges -->
-
-<div align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio">
   <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt">
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+
 </div>
 
-<!-- ==================== CURRENTLY LEARNING ==================== -->
+<!-- ================================================== -->
+<!-- LANGUAGES -->
+<!-- ================================================== -->
 
-## Currently Learning
+## Languages
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Advanced%20C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Advanced C++">
-  <img src="https://img.shields.io/badge/Qt%20Development-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt Development">
-  <img src="https://img.shields.io/badge/SQL%20%26%20Databases-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL and Databases">
+
+  <img src="https://img.shields.io/badge/Ukrainian-Native-0057B7?style=for-the-badge" alt="Ukrainian">
+  <img src="https://img.shields.io/badge/English-Learning-0EA5E9?style=for-the-badge" alt="English">
+
 </div>
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
+<!-- ================================================== -->
+<!-- GITHUB STATISTICS -->
+<!-- ================================================== -->
 
 ## GitHub Statistics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=EduardZherdiev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardZherdiev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
-  <img width="70%" src="https://streak-stats.demolab.com?user=EduardZherdiev&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+
+  <img width="49%" height="180" src="https://github-readme-stats.vercel.app/api?username=EduardZherdiev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&card_width=400" alt="GitHub Stats">
+
+  <img width="49%" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardZherdiev&layout=compact&theme=tokyonight&hide_border=true&card_width=400" alt="Top Languages">
+
 </div>
 
-<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
+<!-- ================================================== -->
+<!-- CURRENT STREAK -->
+<!-- ================================================== -->
 
-<!--
-Contribution Activity graph temporarily disabled.
-The service currently returns: Invalid upstream response (402).
--->
+## Current Streak
 
-<!-- ==================== PROJECTS ==================== -->
+<div align="center">
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=EduardZherdiev&theme=tokyonight&hide_border=true" alt="GitHub Current Streak">
+
+</div>
+
+<!-- ================================================== -->
+<!-- SNAKE CONTRIBUTIONS -->
+<!-- Requires GitHub Actions setup -->
+<!-- ================================================== -->
+
+## Snake Contributions
+
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+
+</div>
+
+<!-- ================================================== -->
+<!-- GITHUB PROFILE TROPHY -->
+<!-- ================================================== -->
+
+## GitHub Trophies
+
+<div align="center">
+
+  <img src="https://github-profile-trophy.vercel.app/?username=EduardZherdiev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies">
+
+</div>
+
+<!-- ================================================== -->
+<!-- WAKATIME STATISTICS -->
+<!-- Replace username after setting up WakaTime -->
+<!-- ================================================== -->
+
+
+
+<!-- ================================================== -->
+<!-- PROJECTS -->
+<!-- ================================================== -->
 
 ## Projects
 
 <div align="center">
-  <a href="https://github.com/EduardZherdiev/TaskManager">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EduardZherdiev&repo=TaskManager&theme=tokyonight&hide_border=true" alt="Project 1">
-  </a>
-  <a href="https://github.com/EduardZherdiev/PowerSubstationMonitoring">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EduardZherdiev&repo=PowerSubstationMonitoring&theme=tokyonight&hide_border=true" alt="Project 2">
-  </a>
-</div>
 
-<!-- ==================== CONTACTS ==================== -->
+  <a href="https://github.com/EduardZherdiev/TaskManager">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EduardZherdiev&repo=TaskManager&theme=tokyonight&hide_border=true" alt="TaskManager">
+  </a>
+
+  <a href="https://github.com/EduardZherdiev/PowerSubstationMonitoring">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EduardZherdiev&repo=PowerSubstationMonitoring&theme=tokyonight&hide_border=true" alt="PowerSubstationMonitoring">
+  </a>
+
+</div>
 
 ## Contacts
 
 <div align="center">
+
   <a href="https://github.com/EduardZherdiev">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
+
 </div>
 
-<!-- ==================== FOOTER ==================== -->
+<!-- ================================================== -->
+<!-- BUY ME A COFFEE -->
+<!-- Replace YOUR_USERNAME with your Buy Me a Coffee username -->
+<!-- ================================================== -->
 
 <div align="center">
+
+  <a href="https://www.buymeacoffee.com/YOUR_USERNAME" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="180">
+  </a>
+
+</div>
+
+
+<!-- ================================================== -->
+<!-- FOOTER -->
+<!-- ================================================== -->
+
+<div align="center">
+
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=2000&color=38BDF8&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Improving" alt="Footer">
-  
+
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%">
+
 </div>
