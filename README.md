@@ -1,18 +1,27 @@
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=180&section=header&text=Eduard%20Zherdiev&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" width="100%">
-
+ 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Student+Programmer;C%2B%2B+%26+Software+Development;Exploring+New+Technologies;Always+Learning+Something+New" alt="Typing SVG">
 </div>
-
+ 
 ## About Me
-
+ 
 <p align="center">
   I'm interested in building practical applications, understanding how software works and continuously improving my programming skills.
 </p>
-
+ 
+<div align="center">
+  <table>
+    <tr>
+      <td>💻 Student programmer</td>
+      <td>⚙️ Focus: C++ &amp; Qt</td>
+      <td>🌱 Learning: new technologies every day</td>
+    </tr>
+  </table>
+</div>
+ 
 ## My Stack
-
+ 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp&theme=dark" title="C++" alt="C++">
   <img src="https://skillicons.dev/icons?i=qt&theme=dark" title="Qt" alt="Qt">
@@ -45,9 +54,9 @@
   <img src="https://skillicons.dev/icons?i=firebase&theme=dark" title="Firebase / Firestore" alt="Firebase">
   <img src="https://skillicons.dev/icons?i=redis&theme=dark" title="Redis" alt="Redis">
 </div>
-
+ 
 ## Environments & Tools
-
+ 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" title="Visual Studio" alt="Visual Studio">
   <img src="https://skillicons.dev/icons?i=clion&theme=dark" title="CLion" alt="CLion">
@@ -73,11 +82,39 @@
   <img src="https://skillicons.dev/icons?i=unity&theme=dark" title="Unity" alt="Unity">
 </div>
 
+
+
+
 ## GitHub Statistics
 
 <p align="center">
+  <img
+    src="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/rank.svg"
+    height="180"
+    alt="GitHub Rank"
+  >
+  &nbsp;&nbsp;
+  <img
+    src="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/languages.svg"
+    height="180"
+    alt="Most Used Languages"
+  >
+</p>
+
+
+<p align="center">
+  <img width="90%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=EduardZherdiev&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity"
+    alt="Contribution Activity Graph"
+  >
+</p>
+
+ 
+## GitHub Statistics
+ 
+<p align="center">
   <img width="49%"
-    src="https://github-readme-stats-fast.vercel.app/api?username=EduardZherdiev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&card_width=450"
+    src="https://github-readme-stats-fast.vercel.app/api?username=EduardZherdiev&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,issues,contribs&line_height=40&card_width=450"
     alt="GitHub Statistics"
   >
   <img width="49%"
@@ -85,8 +122,7 @@
     alt="Most Used Languages"
   >
 </p>
-
-
+ 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake-dark.svg">
@@ -94,35 +130,32 @@
     <img alt="Contribution Snake" src="https://raw.githubusercontent.com/EduardZherdiev/EduardZherdiev/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
 </div>
-
+ 
 ## Featured Projects
-
+ 
 <div align="center">
-  <a href="https://github.com/EduardZherdiev/TaskManager">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EduardZherdiev&repo=TaskManager&theme=tokyonight&hide_border=true" alt="TaskManager">
-  </a>
-  <a href="https://github.com/EduardZherdiev/PowerSubstationMonitoring">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=EduardZherdiev&repo=PowerSubstationMonitoring&theme=tokyonight&hide_border=true" alt="PowerSubstationMonitoring">
-  </a>
+  <a href="https://github.com/EduardZherdiev/TaskManager"><img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardZherdiev&repo=TaskManager&theme=tokyonight&hide_border=true" alt="TaskManager"></a>
+  <a href="https://github.com/EduardZherdiev/PowerSubstationMonitoring"><img width="48%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardZherdiev&repo=PowerSubstationMonitoring&theme=tokyonight&hide_border=true" alt="PowerSubstationMonitoring"></a>
 </div>
-
+ 
 ## Contacts
-
+ 
 <div align="center">
-  <a href="https://github.com/EduardZherdiev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <a href="https://github.com/EduardZherdiev" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF"><img src="https://cdn.simpleicons.org/github/181717" width="36" height="36" alt="GitHub"></picture></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:YOUR_EMAIL@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/YOUR_TELEGRAM" title="Telegram"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="36" height="36" alt="Telegram"></a>
 </div>
-
+ 
 <div align="center">
   <br>
-  <a href="https://www.buymeacoffee.com/YOUR_USERNAME" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="180">
-  </a>
+  <a href="https://www.buymeacoffee.com/YOUR_USERNAME" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="180"></a>
 </div>
-
+ 
 <div align="center">
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=2000&color=38BDF8&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Improving" alt="Footer">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%">
 </div>
+ 
