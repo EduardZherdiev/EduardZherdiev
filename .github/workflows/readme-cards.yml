@@ -1,0 +1,43 @@
+
+name: Generate Profile Cards
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Rank Card
+        uses: h1s97x/gh-readme-card@main
+        with:
+          card: user
+          params: "username=EduardZherdiev&theme=transparent&hide_border=true&hide=stars,commits,prs,issues,contribs&include_all_commits=true&rank_icon=github"
+          path: dist/rank.svg
+
+      - name: Generate Languages Card
+        uses: h1s97x/gh-readme-card@main
+        with:
+          card: langs
+          params: "username=EduardZherdiev&theme=transparent&hide_border=true&layout=compact&langs_count=6"
+          path: dist/languages.svg
+
+      - name: Push cards to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
